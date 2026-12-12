@@ -1,4 +1,4 @@
-# keylogger-dio# Projeto Prático: Simulação e Estudo de Malwares com Python
+Projeto Prático: Simulação e Estudo de Malwares com Python
 
 ## 1. Introdução
 
